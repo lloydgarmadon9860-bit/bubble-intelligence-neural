@@ -1,0 +1,11 @@
+# Omezení a známé problémy
+
+- **Gemini a Gemini Live.** Cloudové modely, souvislá hlasová konverzace, streaming multimédií, nástroje modelu a nastavení API klíče jsou blokované podmínkami poskytovatele. Podmínky a dopad na vydání popisuje README.
+- **Hey Bubble.** Tato fráze funguje jako předpona při aktivním místním diktování. Android spuštění z výchozí role asistenta zprostředkuje gestem nebo tlačítkem podle výrobce. Aplikace nevytváří nepřetržitý proces pro poslech a neotevírá asistentku přes zamčené zařízení.
+- **Hlas.** Sedm profilů je lokálních. Hlasové balíčky jsou závislé na Androidu a zvolené TTS službě. Rozpoznání v zařízení vyžaduje Android 12 a dostupný lokální rozpoznávač.
+- **Obrazovka.** Android může chráněný obsah zakrýt. Snímání vyžaduje aktivní souhlas a od Androidu 14 jedno použití daného oprávnění. Po výběru celé obrazovky je potřeba přepnout na aplikaci, jejíž obsah se má vyfotit. Kamera dává snímek pro latinkové OCR. Spatial Vision, detekce obecných objektů, překlad v aplikaci a video konverzace chybí.
+- **Island.** Překryv se řídí oprávněními a omezeními nad konkrétními aplikacemi. Navigační data závisejí na tom, co navigace vystaví v oznámení. Aplikace používá zalamování podle šířky a bezpečnou oblast displeje. Specifické ovládání pantu a test na skládacím telefonu chybí.
+- **Akce.** Rutiny se spouštějí ručně. Zastavení přeruší budoucí kroky. Kroky, které už proběhly včetně zápisu poznámky, zůstávají provedené. Časovače jsou vázané na živý proces Bubble. Kalendář otevírá návrh bez čtení událostí.
+- **Paměť.** Poznámky a rutiny jsou šifrované klíči z Android Keystore. Úkoly a volby jsou v soukromém úložišti aplikace. Relace místních příkazů jsou dočasné. Export se zapisuje do uživatelem zvoleného souboru, který se při resetu aplikace nesmaže.
+- **Výkon.** 120 FPS je horní mez požadovaného vykreslování na kompatibilním displeji. Bubble Lab ukazuje změřené FPS pohledu orbu, PSS procesu, využití CPU vůči jednomu jádru a stupeň tepelného omezení. Stupeň tepelného omezení neměří teplotu ve stupních.
+- **Další aktualizace.** Navrhuje se ověřit roli asistenta, spolehlivost snímání, navigační oznámení a běh na skutečném skládacím telefonu. Dále připadají v úvahu skupiny projektů a trvalé, volitelné lokální relace. Návrh nijak nemění označení nedokončených funkcí v aktuálním auditu.
